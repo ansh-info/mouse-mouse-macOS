@@ -1,3 +1,5 @@
+
+
 ## Mouse mover for macOS
 
 Python helper that jiggles the cursor so a remote/VM session stays awake. It ignores user input during an initial delay window, then moves the mouse in small random steps until it sees real user input, at which point it stops immediately.
@@ -21,8 +23,7 @@ Python helper that jiggles the cursor so a remote/VM session stays awake. It ign
 ### Install (preferred: uv)
 
 1. Clone the repo and enter it.
-2. Sync dependencies: `uv sync`
-3. If Quartz is missing, add it: `uv add pyobjc-framework-Quartz`
+2. Sync dependencies: `uv sync` (automatically installs Quartz and all other dependencies)
 
 ### Install (optional: pip)
 
